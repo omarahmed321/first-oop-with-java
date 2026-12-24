@@ -24,4 +24,7 @@ return title;
         return pages;
     }
         public abstract String getType();
+        public void setPages(int pages){
+            this.pages=pages;
+        }
 }

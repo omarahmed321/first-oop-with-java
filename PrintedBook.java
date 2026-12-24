@@ -21,8 +21,12 @@ else{
     };
 @Override 
     public void returnBook(){
-        borrowed=false;
-        System.out.println(getTitle()+" returned");
+        if(borrowed){ borrowed=false;
+        System.out.println(getTitle()+" returned");}
+        else{
+            System.out.println("you haven't borrowed book to return.");
+        }
+       
     };
 @Override 
     public boolean isBorrowed(){
