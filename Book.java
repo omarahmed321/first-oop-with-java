@@ -1,4 +1,4 @@
-public class Book {
+public abstract class  Book {
     private String title;
     private String author;
     private int pages;
@@ -23,5 +23,5 @@ return title;
     public int getPages (){
         return pages;
     }
-    
+        public abstract String getType();
 }

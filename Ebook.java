@@ -4,8 +4,13 @@ class Ebook extends Book{
         super(title,author,pages);
         this.fileSize=fileSize;
     }
-public  @Override void printInfo() {
+    @Override
+public   void printInfo() {
     super.printInfo();
     System.out.println("filesize:"+fileSize);
+}
+@Override  
+public String getType(){
+    return "Ebook";
 }
 }
