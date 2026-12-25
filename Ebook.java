@@ -10,7 +10,7 @@ public   void printInfo() {
     System.out.println("filesize:"+fileSize);
 }
 @Override  
-public String getType(){
-    return "Ebook";
+public Booktype getType(){
+    return Booktype.EBOOK;
 }
 }

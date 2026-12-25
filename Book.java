@@ -2,7 +2,7 @@ public abstract class  Book {
     private String title;
     private String author;
     private int pages;
-public final int PAGES =1;
+public static final int MIN_PAGES = 1;
     public Book(String title, String author, int pages) {
         this.title = title;
         this.author = author;
@@ -10,12 +10,13 @@ public final int PAGES =1;
 
     }
 
+
     public void printInfo() {
         System.out.println("type:" + getType());
         System.out.println("title:" + title);
         System.out.println("author:" + author);
         System.out.println("pages:" + pages);
-        System.out.println("minpages:"+PAGES);
+        System.out.println("minpages:"+MIN_PAGES);
 
     }
 
@@ -25,8 +26,14 @@ return title;
     public int getPages (){
         return pages;
     }
-        public abstract String getType();
+        public abstract Booktype getType();
         public void setPages(int pages){
             this.pages=pages;
         }
+@Override 
+public String toString(){
+    return "title:"+title +"| pages:"+pages+"| author:"+author;
 }
+
+
+    }

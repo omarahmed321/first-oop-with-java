@@ -4,10 +4,13 @@ public class PrintedBook extends Book implements Borrowable {
     public PrintedBook(String title, String author, int pages) {
         super(title, author, pages);
     }
+    public PrintedBook(String title,String author){
+      this(title,author,MIN_PAGES);
+    }
 
     @Override
-    public String getType() {
-        return "Printed";
+    public Booktype  getType() {
+        return Booktype.PRINTED;
     }
 
     @Override
