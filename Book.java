@@ -28,7 +28,13 @@ return title;
     }
         public abstract Booktype getType();
         public void setPages(int pages){
-            this.pages=pages;
+
+            if(pages <MIN_PAGES){    
+                 throw new IllegalArgumentException("pages must be at least "+MIN_PAGES);}
+            else{
+               this.pages=pages;
+            }
+        
         }
 @Override 
 public String toString(){
