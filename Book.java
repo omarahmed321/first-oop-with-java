@@ -41,5 +41,15 @@ public String toString(){
     return "title:"+title +"| pages:"+pages+"| author:"+author;
 }
 
+@Override 
+public boolean equals(Object other){
+if(! (other instanceof Book)){
+    return false;
+}
+  Book book = (Book) other; 
+return this.title.equals(book.title) && this.author.equals(book.author);
+
+}
+
 
     }
