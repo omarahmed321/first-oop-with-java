@@ -1,4 +1,4 @@
-class Ebook extends Book{
+public class Ebook extends Book{
     private double fileSize;
     public Ebook(String title,String author,int pages,double fileSize){
         super(title,author,pages);
