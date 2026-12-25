@@ -1,3 +1,6 @@
+import model.*;
+import  service.*;
+
 public class Main {
     public static void main(String[] args) {
         PrintedBook b1 = new PrintedBook("Java Notes", "Omar");

@@ -1,3 +1,4 @@
+package model;
 public class Ebook extends Book{
     private double fileSize;
     public Ebook(String title,String author,int pages,double fileSize){

@@ -1,3 +1,4 @@
+package model;
 public class PrintedBook extends Book implements Borrowable {
     private boolean borrowed;
 
